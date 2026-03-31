@@ -1,0 +1,46 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: rgb(54, 95, 121);
+}
+header {
+  background-color: black;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  
+}
+
+all-images {
+ background-image: url('images/image12.png');
+}
+
+img{
+    border-radius: 12px;
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+}
+
+h3 {
+  text-align: center;
+  color: white;
+  margin-top: 20px;
+  font-size: 23px;
+}
+.movies {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+  padding: 10px;
+  background-color: rgb(54, 95, 121);
+}
+
+.grid-item {
+  background-color: #4caf50;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  font-size: 18px;
+  border: 0 px;
+}
